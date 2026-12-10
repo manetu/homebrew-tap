@@ -2,28 +2,28 @@
 class Agentvisor < Formula
   desc "Manetu AgentVisor — a runtime that confines AI agents"
   homepage "https://github.com/manetu/agentvisor"
-  version "0.12.1-2.342"
+  version "0.12.1-3.344"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/manetu/agentvisor/releases/download/v0.12.1-2.342/agentvisor-darwin-arm64-v0.12.1-2.342.tar.gz"
-      sha256 "77f6f5b0b9cc40eaf587956f2e0c6a4ca27e568beff431b8c7f11f807c9a6c2e"
+      url "https://github.com/manetu/agentvisor/releases/download/v0.12.1-3.344/agentvisor-darwin-arm64-v0.12.1-3.344.tar.gz"
+      sha256 "8fd40171b3ca4df9e731fe4963912ef3637f92d5836278b684330230ed8ea39a"
     end
     on_intel do
-      url "https://github.com/manetu/agentvisor/releases/download/v0.12.1-2.342/agentvisor-darwin-amd64-v0.12.1-2.342.tar.gz"
-      sha256 "4d97b2fe77fc2bd84336b080bbbe6818500f074bf500267523e42b00bc114cca"
+      url "https://github.com/manetu/agentvisor/releases/download/v0.12.1-3.344/agentvisor-darwin-amd64-v0.12.1-3.344.tar.gz"
+      sha256 "49d32ca883cd807c35aac01721c8b490934cb716cd2ebda61f012ddaa2966ced"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/manetu/agentvisor/releases/download/v0.12.1-2.342/agentvisor-linux-arm64-v0.12.1-2.342.tar.gz"
-      sha256 "86bdd6298f3a4067581136284bb63069eb04987f81836f4dd0973119e34d72c0"
+      url "https://github.com/manetu/agentvisor/releases/download/v0.12.1-3.344/agentvisor-linux-arm64-v0.12.1-3.344.tar.gz"
+      sha256 "cb59aed9403507e5b27fe8f3ae4b08af80cd8f83dc5733b4392f9fe204b3bc77"
     end
     on_intel do
-      url "https://github.com/manetu/agentvisor/releases/download/v0.12.1-2.342/agentvisor-linux-amd64-v0.12.1-2.342.tar.gz"
-      sha256 "6e383bb23a778a3b1c6a1f2e637552ba3495fa7aa9a374478fd61f12e7ade3a4"
+      url "https://github.com/manetu/agentvisor/releases/download/v0.12.1-3.344/agentvisor-linux-amd64-v0.12.1-3.344.tar.gz"
+      sha256 "efff56789799857e05f4c725474cf549fa9d167558a7f960c5e1e67669bcfab0"
     end
   end
 
