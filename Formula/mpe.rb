@@ -6,8 +6,8 @@
 class Mpe < Formula
   desc "CLI for the Manetu Policy Engine - policy authoring, testing, and serving"
   homepage "https://github.com/manetu/policyengine"
-  url "https://github.com/manetu/policyengine/archive/refs/tags/v1.5.2.tar.gz"
-  sha256 "b9b681f7afaae1448fdd47189761d643fdaaa05f52e2affa248d158f6b8b259e"
+  url "https://github.com/manetu/policyengine/archive/refs/tags/v1.5.3.tar.gz"
+  sha256 "b8d8f6238fbe37d0a4c56d4b4df739463a9240c1ff1bf0b57e210357e5441c60"
   license "Apache-2.0"
   head "https://github.com/manetu/policyengine.git", branch: "master"
 
